@@ -1,0 +1,12 @@
+# WaveDrive for iOS — Privacy policy (development preview)
+
+Developer: Kutija. Contact: t.davor@gmail.com.
+
+## English
+No account is required. Favorites, recent stations, language and playback preferences and cached artwork are stored locally; device backups may include app data. The Radio Browser directory receives search terms and technical connection data including IP address. Independent radio and artwork hosts receive network requests and may apply their own privacy policies; some streams use HTTP. We do not integrate advertising or analytics SDKs or sell personal data. Broadcasts may include third-party advertising. Optional external links, including Buy Me a Coffee, are governed by their providers. Delete the app to remove local data, subject to backups. Contact the developer for privacy questions and applicable data rights. Apple handles system media controls and App Store services under its own policies.
+
+## Svenska
+Inget konto krävs. Favoriter, senaste stationer, språk, uppspelningsinställningar och cachelagrade bilder sparas lokalt; säkerhetskopior kan innehålla appdata. Radio Browser tar emot söktermer och tekniska uppgifter som IP-adress. Oberoende radiostationer och bildservrar tar emot nätverksanrop och har egna integritetspolicyer; vissa strömmar använder HTTP. Appen innehåller inga egna annons- eller analys-SDK:er och säljer inte personuppgifter. Sändningar kan innehålla reklam. Externa länkar, inklusive Buy Me a Coffee, omfattas av respektive leverantörs villkor. Radera appen för att ta bort lokala data, med förbehåll för säkerhetskopior. Kontakta utvecklaren vid integritetsfrågor. Apples systemfunktioner och App Store omfattas av Apples policyer.
+
+## Hrvatski
+Račun nije potreban. Favoriti, povijest slušanja, jezik, postavke reprodukcije i predmemorirane slike spremaju se lokalno; sigurnosne kopije mogu sadržavati podatke aplikacije. Radio Browser prima pojmove pretraživanja i tehničke podatke poput IP adrese. Neovisne radijske stanice i poslužitelji slika primaju mrežne zahtjeve i imaju vlastita pravila privatnosti; neki streamovi koriste HTTP. Aplikacija nema vlastite oglasne ni analitičke SDK-ove i ne prodaje osobne podatke. Radijski program može sadržavati oglase. Vanjske poveznice, uključujući Buy Me a Coffee, podliježu pravilima svojih pružatelja. Brisanjem aplikacije uklanjaju se lokalni podaci, uz moguću pohranu u sigurnosnim kopijama. Za privatnost kontaktirajte autora. Appleove sistemske funkcije i App Store podliježu Appleovim pravilima.
